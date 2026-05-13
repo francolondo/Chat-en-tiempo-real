@@ -71,7 +71,7 @@ function App() {
   return (
     <div className="flex flex-col h-screen">
       <div className="bg-gray-800 text-white p-4">
-        <h1>Chat</h1>
+        <h1>Chat Prueba de que sirve</h1>
         <span>{cantidad} usuarios conectados</span>
       </div>
       <div className="p-4 border-t">
